@@ -1,0 +1,30 @@
+Algorithm SentenceAnalysis
+
+Variables:
+sentence <: string
+length, words, vowels : integer
+character : character
+i : integer
+
+Begin
+    Read(sentence)
+
+    length <- 0
+    words <- 1
+    vowels <- 0
+
+    for each character in sentence DO
+        length <- length + 1
+
+        If character = 'a' OR 'e' OR 'i' OR 'o' OR 'u' OR 'A' OR 'E' OR 'I' OR 'O' OR 'U' THEN
+            vowels <- vowels + 1
+        EndIf
+    EndFor
+
+    length <- length - 1
+
+    Display(length)
+    Display(words)
+    Display(vowels)
+
+End
