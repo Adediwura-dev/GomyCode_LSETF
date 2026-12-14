@@ -1,0 +1,59 @@
+Algorithm SumDistinct
+
+Variables:
+    A, B : arrays
+    n, m, i, j : integer
+    sum : integer
+    found : boolean
+
+Begin
+    sum ← 0
+
+    // Check elements of A against B
+    For i ← 0 to n-1 DO
+        found ← false
+
+        For j ← 0 to m-1 DO
+            If A[i] = B[j] THEN
+                found ← true
+            EndIf
+        EndFor
+
+        If found = false THEN
+            sum ← sum + A[i]
+        EndIf
+    EndFor
+
+    // Check elements of B against A
+    For j ← 0 to m-1 DO
+        found ← false
+
+        For i ← 0 to n-1 DO
+            If B[j] = A[i] THEN
+                found ← true
+            EndIf
+        EndFor
+
+        If found = false THEN
+            sum ← sum + B[j]
+        EndIf
+    EndFor
+
+    Display(sum)
+End
+
+
+//Dot product
+Procedure dot_product(v1, v2, n, VAR ps)
+
+Variables:
+    i : integer
+
+Begin
+    ps ← 0
+
+    For i ← 0 to n-1 DO
+        ps ← ps + (v1[i] * v2[i])
+    EndFor
+
+End
